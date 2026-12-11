@@ -294,6 +294,9 @@ This repository documents our community service project, its research, activitie
 
 It is intended to provide a reference for students, researchers, educational institutions, and organizations interested in digital development and the Sustainable Development Goals.
 
+## Project Video
+https://youtu.be/ekyBho0dxMg
+
 **Project:** Lack of IT Industries in Peshawar  
 **Institution:** FAST National University of Computer and Emerging Sciences  
 **Project Period:** April–May 2025  
